@@ -6,15 +6,16 @@ Author: Daksh Shah
 
 ## What it is
 
-A static site with no build step: plain HTML and CSS and one small inline script (copy the email address).
+A static site with no build step: plain HTML, CSS and a little inline JavaScript for the animations, the sample Annex A map and the copy-email button. Motion switches off for visitors who ask their device for reduced motion.
 
 - `index.html` – home page with services, how it works, approach to AI and data, sample work, about and contact
 - `privacy.html` – privacy note
 - `404.html` – not-found page for GitHub Pages
 - `styles.css` – all styles, with light and dark themes
+- `fonts/` – Archivo variable font, self-hosted, with its SIL Open Font License
 - `.nojekyll` – tells GitHub Pages to serve the files as they are
 
-No cookies, analytics, forms, external fonts or third-party scripts.
+No cookies, analytics, forms or anything loaded from other servers.
 
 ## Run locally
 
@@ -33,3 +34,5 @@ GitHub Pages: Settings → Pages → Deploy from a branch → `main`, folder `/ 
 ## Licence
 
 Content and design © 2026 Daksh Shah. All rights reserved.
+
+The Archivo font is © The Archivo Project Authors and is used under the SIL Open Font License 1.1 (see `fonts/OFL-Archivo.txt`).

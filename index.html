@@ -4,80 +4,109 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kama GRC</title>
-<meta name="claude:search" content="Website for Kama GRC, a small information security consulting practice offering ISO/IEC 27001 readiness and gap mapping for small companies. Visitors read about services, the step-by-step process, how AI tools and client data are handled, sample work and the founder, then get in touch by email. Clean editorial look with a red brand tab, serif headings and a sample gap list illustration.">
+<meta name="claude:search" content="Website for Kama GRC, a small information security consulting practice offering ISO/IEC 27001 readiness and gap mapping for small companies. A bold red poster-style hero holds an interactive map of the 93 Annex A controls for a fictional company; below are services, a five-step process, the approach to AI and client data, sample work, the founder and an email contact. Big expanded type, red, black and off-white colour fields, scroll animations.">
 <meta name="description" content="Kama GRC helps small Indian companies get ready for ISO/IEC 27001: a clear gap list, prioritised fixes and a roadmap. Advisory only. Founded by Daksh Shah, Mumbai.">
 <meta name="author" content="Daksh Shah">
 <meta property="og:title" content="Kama GRC: ISO/IEC 27001 readiness for small companies">
 <meta property="og:description" content="Gap mapping, prioritised recommendations and a roadmap for small Indian companies preparing for ISO/IEC 27001. Advisory only.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#e3120b">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23e3120b'/%3E%3Ctext x='16' y='23' font-family='Arial,sans-serif' font-weight='700' font-size='19' fill='white' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#d41a10">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23d41a10'/%3E%3Ctext x='16' y='23' font-family='Arial,sans-serif' font-weight='900' font-size='19' fill='white' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="fonts/archivo-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
+<script>
+  // Runs before paint: turns on the menu script styles, and motion only for visitors who have not asked for reduced motion.
+  (function(){var d=document.documentElement;d.classList.add('js');try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('motion')}catch(e){}})();
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="site">
-  <div class="wrap bar">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></symbol>
+  <symbol id="i-risk" viewBox="0 0 24 24"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17v.5"/></symbol>
+  <symbol id="i-audit" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5M8 10.5l2 2 3.5-4"/></symbol>
+  <symbol id="i-q" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.4M12 14.5v.2"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M3 12.5 9 18 21 6"/></symbol>
+  <symbol id="i-min" viewBox="0 0 24 24"><path d="M4 7h16M7 12h10M10 17h4"/></symbol>
+</svg>
+
+<header class="top" id="top-bar">
+  <div class="wrap">
     <a class="brand" href="#top" aria-label="Kama GRC, back to top"><span class="mark" aria-hidden="true">K</span>Kama GRC</a>
-    <nav class="main" aria-label="Main">
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span>Menu</span><i aria-hidden="true"></i></button>
+    <nav class="nav" id="nav" aria-label="Main">
       <a href="#services">Services</a>
       <a href="#how">How it works</a>
       <a href="#ai">AI and your data</a>
       <a href="#work">Sample work</a>
       <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+      <a class="cta-mini" href="#contact">Contact</a>
     </nav>
   </div>
 </header>
 
 <main id="main">
-<section class="hero" id="top">
+<section class="hero on-red" id="top">
   <div class="wrap">
     <div>
-      <h1>Get ready for ISO/IEC 27001 without guessing where you stand</h1>
-      <p class="lede">Kama GRC helps small Indian companies see the gaps between how they work today and what ISO/IEC 27001 asks for, then fix the ones that matter first. You get a plain gap list, prioritised recommendations and a roadmap you can act on.</p>
-      <div class="cta">
-        <a class="btn primary" href="#contact">Book a free discovery call</a>
+      <p class="kicker rise" style="--i:0">ISO/IEC 27001 readiness · Mumbai and Pune</p>
+      <h1><span class="ln"><span style="--i:0">See where you</span></span><span class="ln"><span style="--i:1">stand on ISO 27001.</span></span><span class="ln"><span style="--i:2">Fix what matters first.</span></span></h1>
+      <p class="lede rise" style="--i:1">Kama GRC helps small Indian companies see the gaps between how they work today and what ISO/IEC 27001 asks for. You get a plain gap list, prioritised recommendations and a roadmap you can act on.</p>
+      <div class="cta rise" style="--i:2">
+        <a class="btn solid" href="#contact">Book a free discovery call <span class="arr" aria-hidden="true">→</span></a>
         <a class="btn" href="#how">See how it works</a>
       </div>
-      <ul class="facts">
+      <ul class="facts rise" style="--i:3">
         <li>Advisory only, no certification</li>
-        <li>Mumbai and Pune, remote across India</li>
+        <li>Remote across India</li>
         <li>Scope and fee agreed in writing</li>
       </ul>
     </div>
-    <figure style="margin:0">
-      <div class="doc" role="img" aria-label="Illustration of a sample readiness snapshot for a fictional company, listing ISO/IEC 27001 controls, findings and priorities">
-        <div class="doc-head"><b>Readiness snapshot</b><span>Fernleaf Payments (fictional)</span></div>
-        <table>
-          <thead><tr><th scope="col">Control</th><th scope="col">Finding</th><th scope="col" class="ev">Evidence seen</th><th scope="col">Priority</th></tr></thead>
-          <tbody>
-            <tr><td>6.1.2</td><td>No documented risk assessment method</td><td class="ev">Interview notes</td><td><span class="pri h">High</span></td></tr>
-            <tr><td>A.5.15</td><td>Access reviews not recorded</td><td class="ev">User list export</td><td><span class="pri h">High</span></td></tr>
-            <tr><td>A.8.13</td><td>Backups run, restores never tested</td><td class="ev">Backup job logs</td><td><span class="pri m">Medium</span></td></tr>
-            <tr><td>A.6.3</td><td>Security training given once at joining</td><td class="ev">HR onboarding list</td><td><span class="pri m">Medium</span></td></tr>
-            <tr><td>A.5.24</td><td>Incident steps known but not written</td><td class="ev">Team walkthrough</td><td><span class="pri l">Low</span></td></tr>
-          </tbody>
-        </table>
-        <div class="doc-foot">Every finding points to the evidence behind it. No made-up percentage scores.</div>
+
+    <figure class="map rise" id="map" style="--i:2;margin:0">
+      <figcaption class="map-head"><b>Annex A at a glance</b><span>Sample company: Fernleaf Payments (fictional)</span></figcaption>
+      <div class="map-body">
+        <div class="dial-wrap">
+          <svg class="dial" id="dial" viewBox="0 0 400 400" role="group" aria-label="The 93 ISO/IEC 27001:2022 Annex A controls for a fictional company, as a ring of marks grouped by theme. Use the arrow keys to move between controls."></svg>
+          <div class="dial-centre" aria-hidden="true"><b id="c-big">93</b><span id="c-small">Annex A controls</span></div>
+        </div>
+        <ul class="themes" id="themes"></ul>
       </div>
-      <figcaption class="caption">Illustration of the deliverable format, using the fictional company from the sample work below. Not a real client.</figcaption>
+      <ul class="legend" aria-label="Legend">
+        <li><svg viewBox="0 0 12 22" aria-hidden="true"><line x1="6" y1="3" x2="6" y2="19" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg>In place</li>
+        <li><svg viewBox="0 0 12 22" aria-hidden="true"><line x1="6" y1="3" x2="6" y2="10" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg>Partial</li>
+        <li><svg viewBox="0 0 12 22" aria-hidden="true"><line x1="6" y1="3" x2="6" y2="19" stroke="#0f0f0f" stroke-width="5" stroke-linecap="round"/></svg>Gap</li>
+        <li><svg viewBox="0 0 12 22" aria-hidden="true"><line x1="6" y1="3" x2="6" y2="7" stroke="rgba(255,255,255,.55)" stroke-width="5" stroke-linecap="round"/></svg>Not reviewed</li>
+      </ul>
+      <p class="detail" id="detail" aria-live="polite">Point at a mark, or a theme, to see what it covers.</p>
+      <noscript><p class="detail">This interactive map needs JavaScript. The sample gap list further down shows the same kind of findings.</p></noscript>
+      <p class="map-note">Illustration for a fictional company from the sample work below. Not a real client, and not a score.</p>
     </figure>
   </div>
 </section>
 
-<section class="band" id="services">
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track" id="ticker">
+    <span>ISO/IEC 27001:2022</span><span>Annex A controls</span><span>Statement of Applicability</span><span>Risk assessment</span><span>DPDP Act 2023</span><span>NIST CSF 2.0</span><span>Internal audit preparation</span><span>Security questionnaires</span>
+  </div>
+</div>
+
+<section class="band on-paper" id="services">
   <div class="wrap">
-    <div class="intro">
-      <h2>Services</h2>
-      <p>One clear starting offer, plus focused help where a small team usually gets stuck.</p>
+    <div class="head">
+      <div data-r><span class="tag">Services</span><h2>One clear starting offer</h2></div>
+      <p data-r style="--i:1">Then focused help where a small team usually gets stuck. Every engagement is scoped and priced in writing before it starts.</p>
     </div>
 
-    <div class="lead-offer">
+    <div class="offer" data-r>
       <div>
+        <span class="tag" style="color:var(--dark-accent)">Lead offer</span>
         <h3>ISO/IEC 27001 readiness and gap mapping</h3>
-        <p>For companies planning certification, or facing an enterprise customer's security review. A short, fixed-scope look at where you stand today.</p>
+        <p style="color:#b9bdc1">For companies planning certification, or facing an enterprise customer's security review. A short, fixed-scope look at where you stand today.</p>
         <ul>
           <li>Discovery call to understand your business and scope</li>
           <li>First gap list against the ISO/IEC 27001 clauses and Annex A controls</li>
@@ -86,112 +115,141 @@
           <li>A findings meeting to walk your team through it</li>
         </ul>
       </div>
-      <div>
-        <p class="small">Indicative pilot fee</p>
+      <div class="price-box on-red">
+        <small>Indicative pilot fee</small>
         <p class="price">₹15,000 to ₹25,000</p>
-        <p class="small">For early pilot clients. The final scope and fee depend on your size and are confirmed in writing before any work starts.</p>
-        <p class="small">Optional: lines for India's Digital Personal Data Protection (DPDP) Act mapped alongside, as an operational check. This is not legal advice.</p>
-        <a class="btn primary" href="#contact">Ask about a pilot</a>
+        <p>For early pilot clients. The final scope and fee depend on your size and are confirmed in writing before any work starts.</p>
+        <p>Optional: lines for India's Digital Personal Data Protection (DPDP) Act mapped alongside, as an operational check. This is not legal advice.</p>
+        <a class="btn solid" href="#contact">Ask about a pilot <span class="arr" aria-hidden="true">→</span></a>
       </div>
     </div>
 
-    <div class="grid">
-      <div><h3>Policy review</h3><p>Your existing security policies checked against ISO/IEC 27001, with clear notes on what is missing or out of date.</p></div>
-      <div><h3>Risk assessment workshops</h3><p>A guided session to identify and rate your information security risks. You own the risk decisions; I help structure them.</p></div>
-      <div><h3>Internal audit preparation</h3><p>Help getting ready for your internal audit, with a conflict-of-interest check first so the audit stays independent.</p></div>
-      <div><h3>Security questionnaire help</h3><p>Answers to customer security questionnaires drafted from the controls you really have. Nothing is invented.</p></div>
-      <div><h3>Time-limited GRC advice</h3><p>A fixed block of hours for questions on governance, risk and compliance as they come up.</p></div>
+    <div class="sample" data-r>
+      <div class="sample-head"><b>What a gap list looks like</b><span>Sample rows · Fernleaf Payments (fictional)</span></div>
+      <table>
+        <thead><tr><th scope="col">Control</th><th scope="col">Finding</th><th scope="col" class="ev">Evidence seen</th><th scope="col">Priority</th></tr></thead>
+        <tbody>
+          <tr><td>6.1.2</td><td>No documented risk assessment method</td><td class="ev">Interview notes</td><td><span class="pri h">High</span></td></tr>
+          <tr><td>A.5.15</td><td>Access reviews not recorded</td><td class="ev">User list export</td><td><span class="pri h">High</span></td></tr>
+          <tr><td>A.8.13</td><td>Backups run, restores never tested</td><td class="ev">Backup job logs</td><td><span class="pri m">Medium</span></td></tr>
+          <tr><td>A.6.3</td><td>Security training given once at joining</td><td class="ev">HR onboarding list</td><td><span class="pri m">Medium</span></td></tr>
+          <tr><td>A.5.24</td><td>Incident steps known but not written</td><td class="ev">Team walkthrough</td><td><span class="pri l">Low</span></td></tr>
+        </tbody>
+      </table>
+      <p class="sample-foot">Every finding points to the evidence behind it. No made-up percentage scores.</p>
     </div>
 
-    <div class="notdo">
-      <div>
+    <div class="svc">
+      <article data-r style="--i:0"><svg class="ic" aria-hidden="true"><use href="#i-doc"/></svg><h3>Policy review</h3><p>Your existing security policies checked against ISO/IEC 27001, with clear notes on what is missing or out of date.</p></article>
+      <article data-r style="--i:1"><svg class="ic" aria-hidden="true"><use href="#i-risk"/></svg><h3>Risk assessment workshops</h3><p>A guided session to identify and rate your information security risks. You own the risk decisions; I help structure them.</p></article>
+      <article data-r style="--i:2"><svg class="ic" aria-hidden="true"><use href="#i-audit"/></svg><h3>Internal audit preparation</h3><p>Help getting ready for your internal audit, with a conflict-of-interest check first so the audit stays independent.</p></article>
+      <article data-r style="--i:0"><svg class="ic" aria-hidden="true"><use href="#i-q"/></svg><h3>Security questionnaire help</h3><p>Answers to customer security questionnaires drafted from the controls you really have. Nothing is invented.</p></article>
+      <article data-r style="--i:1"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><h3>Time-limited GRC advice</h3><p>A fixed block of hours for questions on governance, risk and compliance as they come up.</p></article>
+    </div>
+
+    <div class="split">
+      <div data-r>
         <h3>What Kama GRC does not do</h3>
-        <ul>
+        <ul class="nolist">
           <li>Issue ISO/IEC 27001 certificates or run certification audits. Only an accredited certification body can do that.</li>
           <li>Give legal opinions, including on the DPDP Act.</li>
           <li>Penetration testing or vulnerability assessments.</li>
           <li>Guarantee that you will pass an audit or be compliant.</li>
         </ul>
       </div>
-      <div>
+      <div data-r style="--i:1">
         <h3>Who it is for</h3>
         <p>Indian startups and small to mid-sized companies, especially B2B SaaS, IT services, fintech and insurtech, starting with Mumbai and Pune.</p>
-        <p class="later"><b>Coming later:</b> reviews of how companies govern their own AI systems, using ISO/IEC 42001. Not offered yet.</p>
+        <div class="later"><p><b>Coming later:</b> reviews of how companies govern their own AI systems, using ISO/IEC 42001. Not offered yet.</p></div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="band tint" id="how">
+<section class="band on-ink" id="how">
   <div class="wrap">
-    <div class="intro">
-      <h2>How it works</h2>
-      <p>Five steps from a first conversation to a roadmap your team can follow.</p>
+    <div class="head">
+      <div data-r><span class="tag">How it works</span><h2>Five steps to a roadmap</h2></div>
+      <p data-r style="--i:1">From a first conversation to a plan your team can follow. The decisions stay yours at every step.</p>
     </div>
+    <div class="steps-wrap" id="steps">
+    <div class="rail" aria-hidden="true"><i></i></div>
     <ol class="steps">
-      <li><h3>Discovery call</h3><p>A free 30-minute call about your business, your customers' demands and what you want from ISO/IEC 27001.</p></li>
-      <li><h3>Scope in writing</h3><p>A short engagement letter with scope, fee, timeline and what is excluded. An NDA comes before any evidence is shared.</p></li>
-      <li><h3>Review and gap list</h3><p>Interviews and a look at your documents and settings, turned into a gap list where every finding names its evidence.</p></li>
-      <li><h3>Recommendations and roadmap</h3><p>Fixes ranked by risk and effort, laid out as a realistic plan toward a certification audit.</p></li>
-      <li><h3>Findings meeting</h3><p>A walkthrough with your team to answer questions and agree on next steps. The decisions stay yours.</p></li>
+      <li data-r style="--i:0"><span class="dot" aria-hidden="true">1</span><h3>Discovery call</h3><p>A free 30-minute call about your business, your customers' demands and what you want from ISO/IEC 27001.</p></li>
+      <li data-r style="--i:1"><span class="dot" aria-hidden="true">2</span><h3>Scope in writing</h3><p>A short engagement letter with scope, fee, timeline and what is excluded. An NDA comes before any evidence is shared.</p></li>
+      <li data-r style="--i:2"><span class="dot" aria-hidden="true">3</span><h3>Review and gap list</h3><p>Interviews and a look at your documents and settings, turned into a gap list where every finding names its evidence.</p></li>
+      <li data-r style="--i:3"><span class="dot" aria-hidden="true">4</span><h3>Recommendations and roadmap</h3><p>Fixes ranked by risk and effort, laid out as a realistic plan toward a certification audit.</p></li>
+      <li data-r style="--i:4"><span class="dot" aria-hidden="true">5</span><h3>Findings meeting</h3><p>A walkthrough with your team to answer questions and agree on next steps.</p></li>
     </ol>
-    <p class="note">When you are ready for certification, the audit is done by an accredited certification body that you choose. Kama GRC prepares you for it and stays independent of it.</p>
+    </div>
+    <p class="note" data-r>When you are ready for certification, the audit is done by an accredited certification body that you choose. Kama GRC prepares you for it and stays independent of it.</p>
   </div>
 </section>
 
-<section class="band" id="ai">
-  <div class="wrap two">
-    <div>
-      <h2>Approach to AI and your data</h2>
-      <p>Kama GRC uses AI tools to work faster on the repetitive parts: first drafts of policies from tested templates, mapping your answers to ISO/IEC 27001 controls, and organising evidence. That keeps small engagements affordable.</p>
-      <p>AI speeds up the work. It does not make the findings. Every finding, recommendation and document you receive is checked by a person before it reaches you.</p>
+<section class="band on-paper" id="ai">
+  <div class="wrap ai">
+    <div class="ai-copy">
+      <span class="tag" data-r>Approach to AI and your data</span>
+      <p class="big-quote" data-r>AI speeds up the work. <em>It does not make the findings.</em></p>
+      <p data-r>Kama GRC uses AI tools on the repetitive parts: first drafts of policies from tested templates, mapping your answers to ISO/IEC 27001 controls, and organising evidence. That keeps small engagements affordable.</p>
+      <p data-r>Every finding, recommendation and document you receive is checked by a person before it reaches you.</p>
     </div>
     <ul class="rules">
-      <li><b>No client data in public AI tools</b>Your documents and evidence are never pasted into free or public AI chatbots. Where AI is used on client material, it is a business-grade tool with training on your data switched off, or a model run locally.</li>
-      <li><b>AI use is disclosed up front</b>The engagement letter says where AI tools assist the work, so you know before anything starts.</li>
-      <li><b>Nothing invented</b>Questionnaire answers and findings come only from evidence you provided. If something is unclear, you get a question, not a guess.</li>
-      <li><b>Only what is needed</b>I ask for the minimum information needed for the agreed scope and return or delete it when the engagement ends, as agreed in writing.</li>
+      <li data-r style="--i:0"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg><b>No client data in public AI tools</b><span>Your documents and evidence are never pasted into free or public AI chatbots. Where AI is used on client material, it is a business-grade tool with training on your data switched off, or a model run locally.</span></li>
+      <li data-r style="--i:1"><svg class="ic" aria-hidden="true"><use href="#i-eye"/></svg><b>AI use is disclosed up front</b><span>The engagement letter says where AI tools assist the work, so you know before anything starts.</span></li>
+      <li data-r style="--i:2"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><b>Nothing invented</b><span>Questionnaire answers and findings come only from evidence you provided. If something is unclear, you get a question, not a guess.</span></li>
+      <li data-r style="--i:3"><svg class="ic" aria-hidden="true"><use href="#i-min"/></svg><b>Only what is needed</b><span>I ask for the minimum information needed for the agreed scope and return or delete it when the engagement ends, as agreed in writing.</span></li>
     </ul>
   </div>
 </section>
 
-<section class="band tint" id="work">
+<section class="band on-ink" id="work">
   <div class="wrap">
-    <div class="intro">
-      <h2>Sample work</h2>
-      <p>There are no client case studies yet. These are open projects that show the kind of work you would receive. Both are free to read on GitHub.</p>
+    <div class="head">
+      <div data-r><span class="tag">Sample work</span><h2>See the work before you ask</h2></div>
+      <p data-r style="--i:1">There are no client case studies yet. These open projects show the kind of work you would receive.</p>
     </div>
     <div class="work">
-      <article>
-        <div class="tag">ISO/IEC 27001 · sample deliverables</div>
+      <a class="card" data-r style="--i:0" href="https://github.com/dakshshah9135/iso27001-isms-audit-kit" rel="noopener">
+        <div class="viz" aria-hidden="true"><div class="mini" id="mini"></div></div>
+        <span class="tag">ISO/IEC 27001 · sample deliverables</span>
         <h3>ISMS and audit kit</h3>
         <p>A set of sample information security management system documents and internal audit material, written for Fernleaf Payments, a fictional fintech company. It includes an automated check that keeps the documents consistent.</p>
-        <a class="go" href="https://github.com/dakshshah9135/iso27001-isms-audit-kit" rel="noopener">View the kit on GitHub</a>
-      </article>
-      <article>
-        <div class="tag">NIST CSF 2.0 · tool</div>
+        <span class="go">View the kit on GitHub <span class="arr" aria-hidden="true">↗</span></span>
+      </a>
+      <a class="card" data-r style="--i:1" href="https://github.com/dakshshah9135/ComplianceIQ" rel="noopener">
+        <div class="viz" aria-hidden="true"><div class="bars"><div>Govern<span style="--w:62%"></span></div><div>Identify<span style="--w:48%"></span></div><div>Protect<span style="--w:71%"></span></div><div>Detect<span style="--w:39%"></span></div></div></div>
+        <span class="tag">NIST CSF 2.0 · tool</span>
         <h3>ComplianceIQ</h3>
         <p>A tool for working through the NIST Cybersecurity Framework 2.0 and tracking which outcomes are covered. Kama GRC uses this kind of tracking internally to organise an assessment.</p>
-        <a class="go" href="https://github.com/dakshshah9135/ComplianceIQ" rel="noopener">View ComplianceIQ on GitHub</a>
-      </article>
-      <article>
-        <div class="tag">Research · in progress</div>
+        <span class="go">View ComplianceIQ on GitHub <span class="arr" aria-hidden="true">↗</span></span>
+      </a>
+      <div class="card" data-r style="--i:2">
+        <div class="viz" aria-hidden="true"><div class="links-viz"><i style="--h:40%"></i><i class="r" style="--h:72%"></i><i style="--h:55%"></i><i style="--h:88%"></i><i class="r" style="--h:30%"></i><i style="--h:64%"></i><i style="--h:46%"></i><i class="r" style="--h:80%"></i></div></div>
+        <span class="tag">Research · in progress</span>
         <h3>ISO/IEC 27001 and the DPDP Act</h3>
         <p>An ongoing study mapping where ISO/IEC 27001 controls meet the obligations of India's Digital Personal Data Protection Act, and where they fall short. This mapping shapes the optional DPDP lines in a readiness snapshot.</p>
-      </article>
+      </div>
     </div>
+    <p class="work-note" data-r>The small graphics on these cards are decoration, not results.</p>
   </div>
 </section>
 
-<section class="band" id="about">
+<section class="band on-paper" id="about">
   <div class="wrap about">
-    <div>
-      <h2>About the founder</h2>
-      <p>Kama GRC is run by Daksh Shah, a cyber security student in Mumbai focused on governance, risk and compliance. It is a one-person practice, so you work directly with the person doing the work.</p>
-      <p>Kama GRC is a trading name used by Daksh Shah. It is not a registered company.</p>
-      <p><a href="https://www.linkedin.com/in/daksh-shah9135" rel="noopener">Daksh on LinkedIn</a> · <a href="https://github.com/dakshshah9135" rel="noopener">Daksh on GitHub</a></p>
+    <div data-r>
+      <span class="tag">About the founder</span>
+      <p class="name" aria-label="Daksh Shah">Daksh <span>Shah</span></p>
+      <div class="about-copy">
+        <p>Kama GRC is run by Daksh Shah, a cyber security student in Mumbai focused on governance, risk and compliance. It is a one-person practice, so you work directly with the person doing the work.</p>
+      </div>
+      <div class="links">
+        <a class="btn" href="https://www.linkedin.com/in/daksh-shah9135" rel="noopener">LinkedIn <span class="arr" aria-hidden="true">↗</span></a>
+        <a class="btn" href="https://github.com/dakshshah9135" rel="noopener">GitHub <span class="arr" aria-hidden="true">↗</span></a>
+      </div>
+      <p class="trade">Kama GRC is a trading name used by Daksh Shah. It is not a registered company.</p>
     </div>
-    <ul class="cv">
+    <ul class="cv" data-r style="--i:1">
       <li><span>Education</span><span>B.Tech in Cyber Security (third year), Shah &amp; Anchor Kutchhi Engineering College, University of Mumbai</span></li>
       <li><span>ISO/IEC 27001</span><span>ISO 27001 Lead Auditor course completed, certification pending</span></li>
       <li><span>Internships</span><span>Cisco virtual internship (AICTE), Palo Alto Networks virtual internship (AICTE and EduSkills), SAKEC Winter Program</span></li>
@@ -201,20 +259,19 @@
   </div>
 </section>
 
-<section class="band contact" id="contact">
-  <div class="wrap">
-    <div>
+<section class="band on-red contact" id="contact">
+  <div class="wrap contact-grid">
+    <div data-r>
       <h2>Start with a free discovery call</h2>
       <p>Write a few lines about your company, its size and what is driving the interest in ISO/IEC 27001, such as a customer's security review or a certification plan. You will get a reply with a few times for a 30-minute call.</p>
       <a class="mail" href="mailto:kamagrc36@gmail.com?subject=Discovery%20call">kamagrc36@gmail.com</a>
       <div class="cta" style="margin-top:0">
-        <a class="btn primary" href="mailto:kamagrc36@gmail.com?subject=Discovery%20call">Email Kama GRC</a>
+        <a class="btn solid" href="mailto:kamagrc36@gmail.com?subject=Discovery%20call">Email Kama GRC <span class="arr" aria-hidden="true">→</span></a>
         <button class="btn" type="button" id="copy">Copy email address</button>
       </div>
       <p class="copied" id="copied" role="status" aria-live="polite"></p>
     </div>
-    <div>
-      <h3>Before you write</h3>
+    <div data-r style="--i:1">
       <ul>
         <li>Please do not send passwords, customer data or confidential documents by email. If evidence is needed later, it is shared under an NDA.</li>
         <li>Based in Mumbai, India. Meetings in person in Mumbai and Pune, or online.</li>
@@ -225,17 +282,153 @@
 </section>
 </main>
 
-<footer class="site">
+<footer class="foot">
   <div class="wrap">
-    <p>© 2026 Daksh Shah. Kama GRC is a trading name, not a registered company.</p>
-    <p><a href="privacy.html">Privacy note</a> · <a href="mailto:kamagrc36@gmail.com">kamagrc36@gmail.com</a></p>
+    <p class="wordmark" aria-hidden="true">Kama GRC<i></i></p>
+    <div class="foot-row">
+      <p>© 2026 Daksh Shah. Kama GRC is a trading name, not a registered company.</p>
+      <p><a href="privacy.html">Privacy note</a> · <a href="mailto:kamagrc36@gmail.com">kamagrc36@gmail.com</a></p>
+    </div>
   </div>
 </footer>
 
 <script>
 {
-  const b = document.getElementById('copy'), out = document.getElementById('copied');
-  b.addEventListener('click', async () => {
+  const root = document.documentElement;
+  const motion = root.classList.contains('motion');
+
+  // Header: solid once the page scrolls; menu on small screens.
+  const bar = document.getElementById('top-bar');
+  const btn = bar.querySelector('.menu-btn');
+  const onScroll = () => bar.classList.toggle('solid', scrollY > 40);
+  addEventListener('scroll', onScroll, {passive: true}); onScroll();
+  const setMenu = open => { root.classList.toggle('menu-open', open); btn.setAttribute('aria-expanded', open); btn.firstElementChild.textContent = open ? 'Close' : 'Menu'; };
+  btn.addEventListener('click', () => setMenu(!root.classList.contains('menu-open')));
+  document.querySelectorAll('#nav a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+  addEventListener('keydown', e => { if (e.key === 'Escape' && root.classList.contains('menu-open')) { setMenu(false); btn.focus(); } });
+
+  // Hero entrance.
+  requestAnimationFrame(() => document.querySelector('.hero').classList.add('go'));
+
+  // Scroll reveals.
+  const reveals = document.querySelectorAll('[data-r]');
+  if (motion && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {rootMargin: '0px 0px -8% 0px', threshold: .08});
+    reveals.forEach(el => io.observe(el));
+  } else reveals.forEach(el => el.classList.add('in'));
+
+  // Current section in the menu.
+  const links = [...document.querySelectorAll('#nav a')];
+  if ('IntersectionObserver' in window) {
+    const so = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) links.forEach(a => a.setAttribute('aria-current', a.hash === '#' + e.target.id));
+    }), {rootMargin: '-45% 0px -50% 0px'});
+    document.querySelectorAll('main section[id]').forEach(s => so.observe(s));
+  }
+
+  // Ticker: duplicate the items so the loop is seamless.
+  const tk = document.getElementById('ticker');
+  tk.innerHTML += tk.innerHTML;
+
+  // Annex A dial (ISO/IEC 27001:2022 control titles). Statuses are for the fictional sample company only.
+  const groups = [
+    ['Organizational', 5, ['Policies for information security','Information security roles and responsibilities','Segregation of duties','Management responsibilities','Contact with authorities','Contact with special interest groups','Threat intelligence','Information security in project management','Inventory of information and other associated assets','Acceptable use of information and other associated assets','Return of assets','Classification of information','Labelling of information','Information transfer','Access control','Identity management','Authentication information','Access rights','Information security in supplier relationships','Addressing information security within supplier agreements','Managing information security in the ICT supply chain','Monitoring, review and change management of supplier services','Information security for use of cloud services','Information security incident management planning and preparation','Assessment and decision on information security events','Response to information security incidents','Learning from information security incidents','Collection of evidence','Information security during disruption','ICT readiness for business continuity','Legal, statutory, regulatory and contractual requirements','Intellectual property rights','Protection of records','Privacy and protection of PII','Independent review of information security','Compliance with policies, rules and standards for information security','Documented operating procedures']],
+    ['People', 6, ['Screening','Terms and conditions of employment','Information security awareness, education and training','Disciplinary process','Responsibilities after termination or change of employment','Confidentiality or non-disclosure agreements','Remote working','Information security event reporting']],
+    ['Physical', 7, ['Physical security perimeters','Physical entry','Securing offices, rooms and facilities','Physical security monitoring','Protecting against physical and environmental threats','Working in secure areas','Clear desk and clear screen','Equipment siting and protection','Security of assets off-premises','Storage media','Supporting utilities','Cabling security','Equipment maintenance','Secure disposal or re-use of equipment']],
+    ['Technological', 8, ['User endpoint devices','Privileged access rights','Information access restriction','Access to source code','Secure authentication','Capacity management','Protection against malware','Management of technical vulnerabilities','Configuration management','Information deletion','Data masking','Data leakage prevention','Information backup','Redundancy of information processing facilities','Logging','Monitoring activities','Clock synchronization','Use of privileged utility programs','Installation of software on operational systems','Networks security','Security of network services','Segregation of networks','Web filtering','Use of cryptography','Secure development life cycle','Application security requirements','Secure system architecture and engineering principles','Secure coding','Security testing in development and acceptance','Outsourced development','Separation of development, test and production environments','Change management','Test information','Protection during audit testing']]
+  ];
+  const status = {};
+  '5.7 5.12 5.24 5.27 5.30 5.35 8.11 8.12 8.16 8.29'.split(' ').forEach(k => status[k] = 'gap');
+  '5.9 5.15 5.18 5.19 5.22 5.23 5.31 5.34 5.37 6.3 6.7 6.8 7.7 8.2 8.8 8.9 8.13 8.15 8.25 8.32'.split(' ').forEach(k => status[k] = 'part');
+  '7.4 7.11 7.12 7.13'.split(' ').forEach(k => status[k] = 'na');
+  const notes = {'5.15': 'Access reviews not recorded.', '8.13': 'Backups run, restores never tested.', '6.3': 'Security training given once at joining.', '5.24': 'Incident steps known but not written.'};
+  const words = {ok: 'In place', part: 'Partial', gap: 'Gap', na: 'Not reviewed in this snapshot'};
+  const short = {ok: 'In place', part: 'Partial', gap: 'Gap', na: 'Not reviewed'};
+  const dial = document.getElementById('dial'), detail = document.getElementById('detail');
+  const cBig = document.getElementById('c-big'), cSmall = document.getElementById('c-small');
+  const C = 200, R0 = 104, R1 = 166, GAP = 3, SLOTS = 93 + GAP * 4, STEP = 360 / SLOTS;
+  const pt = (r, deg) => { const a = (deg - 90) * Math.PI / 180; return [(C + r * Math.cos(a)).toFixed(2), (C + r * Math.sin(a)).toFixed(2)]; };
+  const len = {ok: 1, part: .45, gap: 1, na: .2};
+  const col = {ok: '#ffffff', part: '#ffffff', gap: '#0f0f0f', na: 'rgba(255,255,255,.55)'};
+  let svg = `<circle class="ring" cx="${C}" cy="${C}" r="${R0 - 10}"/>`, slot = GAP / 2, d = 0;
+  const themeStats = [];
+  groups.forEach(([name, g, titles], gi) => {
+    const start = slot, st = {ok: 0, part: 0, gap: 0, na: 0};
+    titles.forEach((t, i) => {
+      const id = g + '.' + (i + 1), s = status[id] || 'ok'; st[s]++;
+      const a = (slot + .5) * STEP, outer = R0 + (R1 - R0) * len[s];
+      const [x1, y1] = pt(R0, a), [x2, y2] = pt(outer, a), [hx, hy] = pt(R1 + 6, a), [ix, iy] = pt(R0 - 4, a);
+      svg += `<g class="t" data-g="${gi}" data-id="${id}" data-s="${s}" tabindex="-1" role="button" aria-label="A.${id} ${t}, ${words[s]}" style="--d:${d++}"><line class="h" x1="${ix}" y1="${iy}" x2="${hx}" y2="${hy}"/><line class="v" pathLength="1" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${col[s]}"/></g>`;
+      slot++;
+    });
+    // Theme arc outside the ring; the theme list beside the dial names each one.
+    const a0 = start * STEP + 1, a1 = slot * STEP - 1, R = R1 + 16;
+    const [ax, ay] = pt(R, a0), [bx, by] = pt(R, a1);
+    svg += `<path class="arc" data-g="${gi}" pathLength="1" d="M${ax} ${ay}A${R} ${R} 0 ${a1 - a0 > 180 ? 1 : 0} 1 ${bx} ${by}"/>`;
+    slot += GAP;
+    themeStats.push([name, g, titles.length, st]);
+  });
+  dial.innerHTML = svg;
+  const ticks = [...dial.querySelectorAll('.t')];
+  ticks[0].tabIndex = 0;
+  const title = id => { const [g, i] = id.split('.'); return groups.find(x => x[1] == g)[2][i - 1]; };
+  const total = {ok: 0, part: 0, gap: 0, na: 0};
+  themeStats.forEach(([, , , st]) => Object.keys(st).forEach(k => total[k] += st[k]));
+  const summary = st => [st.gap && `${st.gap} gap${st.gap > 1 ? 's' : ''}`, st.part && `${st.part} partial`, st.na && `${st.na} not reviewed`].filter(Boolean).join(' · ') || 'All in place';
+  document.getElementById('themes').innerHTML = themeStats.map(([name, g, n, st], gi) => `<li><button type="button" data-g="${gi}" aria-label="${name}: ${n} controls, ${summary(st)}"><span class="th-top">${name}<em>${n} controls</em></span><span class="stack" aria-hidden="true">${['ok', 'part', 'gap', 'na'].filter(k => st[k]).map(k => `<i class="${k}" style="--n:${st[k]}"></i>`).join('')}</span><span class="th-sub">${summary(st)}</span></button></li>`).join('');
+  const reset = () => { cBig.textContent = '93'; cSmall.textContent = 'Annex A controls'; };
+  let sel = null;
+  const clearDim = () => { dial.classList.remove('dim'); dial.querySelectorAll('.on').forEach(e => e.classList.remove('on')); document.querySelectorAll('#themes button').forEach(b => b.classList.remove('on')); };
+  const showTick = t => {
+    clearDim(); if (sel) sel.classList.remove('sel'); sel = t; t.classList.add('sel');
+    const id = t.dataset.id, s = t.dataset.s;
+    cBig.textContent = 'A.' + id; cSmall.textContent = short[s];
+    detail.innerHTML = `<strong>A.${id} ${title(id)}</strong><br>${words[s]}${notes[id] ? ': ' + notes[id] : '.'}`;
+  };
+  const showTheme = gi => {
+    if (sel) { sel.classList.remove('sel'); sel = null; }
+    clearDim(); dial.classList.add('dim');
+    dial.querySelectorAll(`[data-g="${gi}"]`).forEach(e => e.classList.add('on'));
+    document.querySelector(`#themes button[data-g="${gi}"]`).classList.add('on');
+    const [name, , n, st] = themeStats[gi];
+    cBig.textContent = n; cSmall.textContent = name;
+    detail.innerHTML = `<strong>${name} controls (A.${themeStats[gi][1]})</strong><br>${n} controls: ${summary(st)}.`;
+  };
+  dial.addEventListener('pointerover', e => { const t = e.target.closest('.t'); if (t) showTick(t); });
+  dial.addEventListener('click', e => { const t = e.target.closest('.t'); if (t) showTick(t); });
+  dial.addEventListener('focusin', e => { const t = e.target.closest('.t'); if (t) showTick(t); });
+  dial.addEventListener('keydown', e => {
+    const i = ticks.indexOf(e.target.closest('.t')); if (i < 0) return;
+    const step = {ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1}[e.key];
+    const j = e.key === 'Home' ? 0 : e.key === 'End' ? ticks.length - 1 : step ? (i + step + ticks.length) % ticks.length : -1;
+    if (j < 0) return; e.preventDefault();
+    ticks[i].tabIndex = -1; ticks[j].tabIndex = 0; ticks[j].focus();
+  });
+  const themesEl = document.getElementById('themes');
+  ['pointerover', 'focusin', 'click'].forEach(ev => themesEl.addEventListener(ev, e => { const b = e.target.closest('button'); if (b) showTheme(+b.dataset.g); }));
+  document.getElementById('map').addEventListener('pointerleave', () => { clearDim(); if (sel) { sel.classList.remove('sel'); sel = null; } reset(); detail.textContent = 'Point at a mark, or a theme, to see what it covers.'; });
+  // Draw the ring once it scrolls into view.
+  if (motion && 'IntersectionObserver' in window) {
+    const dio = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { dial.classList.add('drawn'); dio.disconnect(); } }, {threshold: .25});
+    dio.observe(dial);
+  } else dial.classList.add('drawn');
+
+  // Small decorative grid on the kit card.
+  document.getElementById('mini').innerHTML = Array.from({length: 93}, (_, i) => `<i class="${i % 11 === 3 ? 'r' : i % 3 ? 'k' : ''}"></i>`).join('');
+
+  // How it works: the rail fills and the steps light up as you scroll.
+  const stepsEl = document.getElementById('steps'), rail = stepsEl.querySelector('.rail i'), items = [...stepsEl.querySelectorAll('li')];
+  const prog = () => {
+    const r = stepsEl.getBoundingClientRect(), vh = innerHeight;
+    const p = motion ? Math.min(1, Math.max(0, (vh * .75 - r.top) / (r.height + vh * .2))) : 1;
+    rail.style.setProperty('--p', p.toFixed(3));
+    items.forEach((li, i) => li.classList.toggle('lit', p >= (i + .3) / items.length));
+  };
+  addEventListener('scroll', prog, {passive: true}); addEventListener('resize', prog); prog();
+
+  // Copy email.
+  const out = document.getElementById('copied');
+  document.getElementById('copy').addEventListener('click', async () => {
     try { await navigator.clipboard.writeText('kamagrc36@gmail.com'); out.textContent = 'Email address copied.'; }
     catch (e) { out.textContent = 'Copy did not work here. The address is kamagrc36@gmail.com.'; }
   });
