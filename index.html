@@ -422,6 +422,18 @@
   };
   addEventListener('scroll', prog, {passive: true}); addEventListener('resize', prog); prog();
 
+  // Ticker dots: hide the dot on any item that ends a wrapped line.
+  const lineEnds = ul => {
+    const run = () => {
+      const items = Array.from(ul.children);
+      items.forEach((li, i) => { const n = items[i + 1]; li.classList.toggle('eol', !!n && n.offsetTop > li.offsetTop + 1); });
+    };
+    run();
+    if ('ResizeObserver' in window) new ResizeObserver(run).observe(ul);
+    if (document.fonts) document.fonts.ready.then(run);
+  };
+  lineEnds(document.getElementById('ticker'));
+
   // Copy email.
   const out = document.getElementById('copied');
   document.getElementById('copy').addEventListener('click', async () => {
