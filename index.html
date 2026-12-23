@@ -16,7 +16,9 @@
 <link rel="stylesheet" href="styles.css">
 <script>
   // Runs before paint: turns on the menu script styles, and motion only for visitors who have not asked for reduced motion.
-  (function(){var d=document.documentElement;d.classList.add('js');try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('motion')}catch(e){}})();
+  (function(){var d=document.documentElement;d.classList.add('js');try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('motion')}catch(e){}
+  // Safety net: if the page script never finishes setting up reveals, show everything.
+  setTimeout(function(){if(!d.classList.contains('ready'))d.classList.remove('motion')},3000)})();
 </script>
 </head>
 <body>
@@ -308,6 +310,21 @@
     const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {rootMargin: '0px 0px -8% 0px', threshold: .08});
     reveals.forEach(el => io.observe(el));
   } else reveals.forEach(el => el.classList.add('in'));
+  document.documentElement.classList.add('ready');
+
+  // Service items: a faint spotlight follows a mouse pointer (idea from React Bits SpotlightCard,
+  // rewritten in plain JS). Fine hovering pointers only, never touch, and only with motion allowed.
+  if (motion && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    root.classList.add('spot');
+    document.querySelectorAll('.svc article').forEach(a => {
+      let raf = 0, x = 0, y = 0;
+      a.addEventListener('pointermove', e => {
+        if (e.pointerType !== 'mouse') return;
+        const r = a.getBoundingClientRect(); x = e.clientX - r.left; y = e.clientY - r.top;
+        if (!raf) raf = requestAnimationFrame(() => { raf = 0; a.style.setProperty('--mx', x + 'px'); a.style.setProperty('--my', y + 'px'); });
+      });
+    });
+  }
 
   // Current section in the menu.
   const links = [...document.querySelectorAll('#nav a')];
