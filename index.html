@@ -10,8 +10,8 @@
 <meta property="og:title" content="Kama GRC: ISO/IEC 27001 readiness for small companies">
 <meta property="og:description" content="Gap mapping, prioritised recommendations and a roadmap for small Indian companies preparing for ISO/IEC 27001. Advisory only.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#d41a10">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23d41a10'/%3E%3Ctext x='16' y='23' font-family='Arial,sans-serif' font-weight='900' font-size='19' fill='white' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#789575">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23789575'/%3E%3Ctext x='16' y='23' font-family='Arial,sans-serif' font-weight='900' font-size='19' fill='%230f0f0f' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="fonts/archivo-variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 <script>
@@ -78,10 +78,10 @@
         <ul class="themes" id="themes"></ul>
       </div>
       <ul class="legend" aria-label="Legend">
-        <li><svg viewBox="0 0 12 22" aria-hidden="true"><line x1="6" y1="3" x2="6" y2="19" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg>In place</li>
-        <li><svg viewBox="0 0 12 22" aria-hidden="true"><line x1="6" y1="3" x2="6" y2="10" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg>Partial</li>
-        <li><svg viewBox="0 0 12 22" aria-hidden="true"><line x1="6" y1="3" x2="6" y2="19" stroke="#0f0f0f" stroke-width="5" stroke-linecap="round"/></svg>Gap</li>
-        <li><svg viewBox="0 0 12 22" aria-hidden="true"><line x1="6" y1="3" x2="6" y2="7" stroke="rgba(255,255,255,.55)" stroke-width="5" stroke-linecap="round"/></svg>Not reviewed</li>
+        <li><svg viewBox="0 0 12 22" aria-hidden="true"><line x1="6" y1="3" x2="6" y2="19" stroke="#0f0f0f" stroke-width="5" stroke-linecap="round"/></svg>In place</li>
+        <li><svg viewBox="0 0 12 22" aria-hidden="true"><line x1="6" y1="3" x2="6" y2="10" stroke="#0f0f0f" stroke-opacity=".55" stroke-width="5" stroke-linecap="round"/></svg>Partial</li>
+        <li><svg viewBox="0 0 12 22" aria-hidden="true"><line x1="6" y1="3" x2="6" y2="19" stroke="#f7f8ec" stroke-width="5" stroke-linecap="round"/></svg>Gap</li>
+        <li><svg viewBox="0 0 12 22" aria-hidden="true"><line x1="6" y1="3" x2="6" y2="7" stroke="rgba(15,15,15,.25)" stroke-width="5" stroke-linecap="round"/></svg>Not reviewed</li>
       </ul>
       <p class="detail" id="detail" aria-live="polite">Point at a mark, or a theme, to see what it covers.</p>
       <noscript><p class="detail">This interactive map needs JavaScript. The sample gap list further down shows the same kind of findings.</p></noscript>
@@ -354,7 +354,7 @@
   const C = 200, R0 = 104, R1 = 166, GAP = 3, SLOTS = 93 + GAP * 4, STEP = 360 / SLOTS;
   const pt = (r, deg) => { const a = (deg - 90) * Math.PI / 180; return [(C + r * Math.cos(a)).toFixed(2), (C + r * Math.sin(a)).toFixed(2)]; };
   const len = {ok: 1, part: .45, gap: 1, na: .2};
-  const col = {ok: '#ffffff', part: '#ffffff', gap: '#0f0f0f', na: 'rgba(255,255,255,.55)'};
+  const col = {ok: '#0f0f0f', part: 'rgba(15,15,15,.55)', gap: '#f7f8ec', na: 'rgba(15,15,15,.25)'};
   let svg = `<circle class="ring" cx="${C}" cy="${C}" r="${R0 - 10}"/>`, slot = GAP / 2, d = 0;
   const themeStats = [];
   groups.forEach(([name, g, titles], gi) => {
