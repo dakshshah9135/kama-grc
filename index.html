@@ -211,27 +211,23 @@
     </div>
     <div class="work">
       <a class="card" data-r style="--i:0" href="https://github.com/dakshshah9135/iso27001-isms-audit-kit" rel="noopener">
-        <div class="viz" aria-hidden="true"><div class="mini" id="mini"></div></div>
-        <span class="tag">ISO/IEC 27001 · sample deliverables</span>
         <h3>ISMS and audit kit</h3>
+        <p class="kind">ISO/IEC 27001 · sample deliverables</p>
         <p>A set of sample information security management system documents and internal audit material, written for Fernleaf Payments, a fictional fintech company. It includes an automated check that keeps the documents consistent.</p>
         <span class="go">View the kit on GitHub <span class="arr" aria-hidden="true">↗</span></span>
       </a>
       <a class="card" data-r style="--i:1" href="https://github.com/dakshshah9135/ComplianceIQ" rel="noopener">
-        <div class="viz" aria-hidden="true"><div class="bars"><div>Govern<span style="--w:62%"></span></div><div>Identify<span style="--w:48%"></span></div><div>Protect<span style="--w:71%"></span></div><div>Detect<span style="--w:39%"></span></div></div></div>
-        <span class="tag">NIST CSF 2.0 · tool</span>
         <h3>ComplianceIQ</h3>
+        <p class="kind">NIST CSF 2.0 · tool</p>
         <p>A tool for working through the NIST Cybersecurity Framework 2.0 and tracking which outcomes are covered. Kama GRC uses this kind of tracking internally to organise an assessment.</p>
         <span class="go">View ComplianceIQ on GitHub <span class="arr" aria-hidden="true">↗</span></span>
       </a>
       <div class="card" data-r style="--i:2">
-        <div class="viz" aria-hidden="true"><div class="links-viz"><i style="--h:40%"></i><i class="r" style="--h:72%"></i><i style="--h:55%"></i><i style="--h:88%"></i><i class="r" style="--h:30%"></i><i style="--h:64%"></i><i style="--h:46%"></i><i class="r" style="--h:80%"></i></div></div>
-        <span class="tag">Research · in progress</span>
         <h3>ISO/IEC 27001 and the DPDP Act</h3>
+        <p class="kind">Research · in progress</p>
         <p>An ongoing study mapping where ISO/IEC 27001 controls meet the obligations of India's Digital Personal Data Protection Act, and where they fall short. This mapping shapes the optional DPDP lines in a readiness snapshot.</p>
       </div>
     </div>
-    <p class="work-note" data-r>The small graphics on these cards are decoration, not results.</p>
   </div>
 </section>
 
@@ -409,8 +405,6 @@
     dio.observe(dial);
   } else dial.classList.add('drawn');
 
-  // Small decorative grid on the kit card.
-  document.getElementById('mini').innerHTML = Array.from({length: 93}, (_, i) => `<i class="${i % 11 === 3 ? 'r' : i % 3 ? 'k' : ''}"></i>`).join('');
 
   // How it works: the rail fills and the steps light up as you scroll.
   const stepsEl = document.getElementById('steps'), rail = stepsEl.querySelector('.rail i'), items = [...stepsEl.querySelectorAll('li')];
