@@ -326,10 +326,6 @@
     document.querySelectorAll('main section[id]').forEach(s => so.observe(s));
   }
 
-  // Ticker: duplicate the items so the loop is seamless.
-  const tk = document.getElementById('ticker');
-  tk.innerHTML += tk.innerHTML;
-
   // Annex A dial (ISO/IEC 27001:2022 control titles). Statuses are for the fictional sample company only.
   const groups = [
     ['Organizational', 5, ['Policies for information security','Information security roles and responsibilities','Segregation of duties','Management responsibilities','Contact with authorities','Contact with special interest groups','Threat intelligence','Information security in project management','Inventory of information and other associated assets','Acceptable use of information and other associated assets','Return of assets','Classification of information','Labelling of information','Information transfer','Access control','Identity management','Authentication information','Access rights','Information security in supplier relationships','Addressing information security within supplier agreements','Managing information security in the ICT supply chain','Monitoring, review and change management of supplier services','Information security for use of cloud services','Information security incident management planning and preparation','Assessment and decision on information security events','Response to information security incidents','Learning from information security incidents','Collection of evidence','Information security during disruption','ICT readiness for business continuity','Legal, statutory, regulatory and contractual requirements','Intellectual property rights','Protection of records','Privacy and protection of PII','Independent review of information security','Compliance with policies, rules and standards for information security','Documented operating procedures']],
